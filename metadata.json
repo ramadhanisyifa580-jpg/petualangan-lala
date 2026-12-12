@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Lala: Jelajahi Kebun Sayur Ajaib!",
+  "description": "Berpetualang, Mengenal Sayuran, dan Belajar Hidup Sehat! Game edukasi 3D adventure interaktif untuk anak usia 5-6 tahun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
